@@ -1,0 +1,12 @@
+﻿fastapi
+uvicorn
+sentence-transformers
+numpy
+scikit-learn
+nltk
+yake
+openai
+python-dotenv
+google-api-python-client
+google-auth
+google-auth-oauthlib

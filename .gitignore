@@ -1,0 +1,29 @@
+# Google OAuth credentials
+credentials.json
+token.json
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+.env
+# Local database
+*.db
+
+# OAuth token backups
+token_backup*.json
+token_before_*.json
+
+# Build artifacts
+build/
+dist/
+# IDE and machine-specific configuration
+.idea/
+**/.idea/
+local.properties
+**/local.properties
+# Native host Python cache
+native_host/__pycache__/
+# Generated native messaging manifest contains machine-specific paths and extension ID
+native_host/com.taskflow.native.json
